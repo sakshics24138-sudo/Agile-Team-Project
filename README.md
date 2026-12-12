@@ -1,3 +1,2 @@
 # Agile-Team-Project
-Mini project for Agile 
-sakshi samse 
+Mini project for Agile practical
